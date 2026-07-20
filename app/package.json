@@ -1,8 +1,0 @@
-{
-  "name": "bender-media-studio",
-  "productName": "Bender Media Studio",
-  "version": "1.0.0",
-  "description": "Bender Media Studio - portable ffmpeg media tool",
-  "main": "main.js",
-  "author": "Bender"
-}
