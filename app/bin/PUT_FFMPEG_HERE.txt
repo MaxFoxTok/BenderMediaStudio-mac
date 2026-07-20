@@ -1,0 +1,2 @@
+Place the arm64 ffmpeg binary here as: ffmpeg
+Run: npm run ffmpeg   (or scripts/fetch-ffmpeg.sh)

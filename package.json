@@ -1,0 +1,45 @@
+{
+  "name": "bender-media-studio",
+  "productName": "Bender Media Studio",
+  "version": "1.0.0",
+  "description": "Bender Media Studio - portable ffmpeg media tool",
+  "author": "Bender",
+  "main": "app/main.js",
+  "scripts": {
+    "start": "electron app",
+    "ffmpeg": "bash scripts/fetch-ffmpeg.sh",
+    "dist": "electron-builder --mac --arm64"
+  },
+  "build": {
+    "appId": "com.bender.mediastudio",
+    "productName": "Bender Media Studio",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "app/**/*"
+    ],
+    "asarUnpack": [
+      "app/bin/**"
+    ],
+    "mac": {
+      "target": [
+        { "target": "dmg", "arch": ["arm64"] }
+      ],
+      "category": "public.app-category.video",
+      "icon": "build/icon.png",
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist",
+      "identity": null
+    },
+    "dmg": {
+      "title": "Bender Media Studio"
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  }
+}
